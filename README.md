@@ -83,6 +83,7 @@ Contributions welcome. Please keep entries factual and free of marketing languag
 
 Reusable agent-memory workflows and templates for knowledge practices agents can adopt directly, not general prompt packs.
 
+- [Crads-AI](https://github.com/cradsdavis-cell/crads-ai) - AGPL-3.0 license; self-hosted assistant built on Claude Code whose memory is a file-based brain of plain Markdown in git, built from an onboarding interview, read by its skills and scheduler, and pushed to a private GitHub repository on the user's account.
 - [Essence](https://github.com/thesiclab/essence) - AGPL-3.0 license; Claude Code hooks and Markdown files (a portrait, one landscape per area of work, procedure and ability files, and a monthly notes folder) that carry an agents identity and work context across sessions, updated from the session transcript at compaction and session end by a headless claude -p run.
 - [memento-md](https://github.com/AndreySukhanov/memento) - Source-available license, free for non-commercial use; Claude Code plugin that organizes task memory in five Markdown files with append-only decision records, Stop-hook checks for specific memory gaps, and optional cold-read reviews by other model families.
 - [Minetique](https://github.com/99ways-io/minetique) - PolyForm Shield 1.0.0 license (source-available); knowledge base in a Git repo that Claude Code and Codex read before each task, which records what made a confirmed result right and files the rule behind each lesson in a playbook with its source and evidence state.
